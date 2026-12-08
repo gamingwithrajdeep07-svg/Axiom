@@ -23,9 +23,9 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "You", // required by Discord API, not shown in the client
+        name: "/help | axiom.com", // required by Discord API, not shown in the client
         state: "made by @gamingwithrajdeep",     // this is what people actually see
-        type: 2,               // Custom
+        type: 0,               // Custom
       },
     ],
   },
